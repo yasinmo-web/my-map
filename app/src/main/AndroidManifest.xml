@@ -1,0 +1,22 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Permission to use the internet for map functionalities -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+    
+    <!-- Permission for accessing user location -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+
+    <application
+        android:label="MapViewer"
+        android:icon="@mipmap/ic_launcher">
+        <activity
+            android:name=".MapActivity"
+            android:launchMode="singleTask"
+            android:theme="@style/Theme.MapViewer"
+            android:configChanges="orientation|keyboardHidden|screenSize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
